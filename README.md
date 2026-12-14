@@ -2,13 +2,16 @@
 
 **AI Engineer building LLM applications that are tested, measured and deployed.**
 
-I'm an MCA graduate (2026) from Kerala, India. I work mainly with Python, LangGraph, RAG and FastAPI, and I care about proving that an AI system works, not just that it runs.
+I'm an MCA graduate (2026) from Kerala, India(Open To Relocate). I work mainly with Python, LangGraph, RAG and FastAPI, and I care about proving that an AI system works, not just that it runs.
 
 **Open to AI Engineer, Generative AI and LLM roles.** [Connect on LinkedIn](https://www.linkedin.com/in/akash-p-a80255291/)
+
+🌐 **Personal Portfolio:** [https://akash-p.vercel.app/](https://akash-p.vercel.app/)
 
 ## Featured projects
 
 ### [CareerPilot AI](https://github.com/akashp2002/careerpilot_ai)
+
 An AI agent that finds jobs matching your resume and backs every claimed strength with a quote from it.
 
 - Ranking quality (NDCG@10) raised from 0.68 to 0.94 on a small hand-graded test set
@@ -18,6 +21,7 @@ An AI agent that finds jobs matching your resume and backs every claimed strengt
 [Live demo](https://ai-careerpilot.duckdns.org) (no sign-up needed) · [Video](https://youtu.be/57b9VlmswFI)
 
 ### [Cloudflare Incident RAG](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT)
+
 Answers questions about Cloudflare outages from 99 public postmortems, with sources, and declines when the reports don't have the answer.
 
 - Top-1 retrieval accuracy raised from 92.5% to 96.9% on 322 questions
