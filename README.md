@@ -18,7 +18,7 @@ An AI agent that finds jobs matching your resume and backs every claimed strengt
 - 500+ tests and a ranking-quality check run before each AWS deployment
 - **Built with:** LangGraph, MCP, FastAPI, PostgreSQL, Redis, React, AWS
 
-[Live demo](https://ai-careerpilot.duckdns.org) (no sign-up needed) · [Video](https://youtu.be/57b9VlmswFI)
+[Live demo](https://ai-careerpilot.duckdns.org) (no sign-up needed) · [Video](https://youtu.be/81gS3jY-cFY?si=qlEKEdS3ZKA7NSh3)
 
 ### [Cloudflare Incident RAG](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT)
 
