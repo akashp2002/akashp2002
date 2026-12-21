@@ -14,8 +14,8 @@ I'm an MCA graduate (2026) from Kerala, India(Open To Relocate). I work mainly w
 
 An AI agent that finds jobs matching your resume and backs every claimed strength with a quote from it.
 
-- Ranking quality (NDCG@10) raised from 0.68 to 0.94 on a small hand-graded test set
-- 500+ tests and a ranking-quality check run before each AWS deployment
+- Ranking quality (NDCG@10) raised from 0.68 to 0.94 on 330 graded resume-job pairs
+- 750+ tests, a ranking-quality check and an agent evaluation run before each AWS deployment
 - **Built with:** LangGraph, MCP, FastAPI, PostgreSQL, Redis, React, AWS
 
 [Live demo](https://ai-careerpilot.duckdns.org) (no sign-up needed) · [Video](https://youtu.be/81gS3jY-cFY?si=qlEKEdS3ZKA7NSh3)
@@ -29,6 +29,11 @@ Answers questions about Cloudflare outages from 99 public postmortems, with sour
 - **Built with:** LlamaIndex, Qdrant, BM25, cross-encoder reranking, FastAPI, React, Docker
 
 [Live demo](https://cloudflare-assistant.vercel.app/) · [Video](https://youtu.be/mhkmam5SiZw)
+
+## Open source
+
+- **[huggingface/sentence-transformers #4652](https://github.com/huggingface/sentence-transformers/pull/4652)** (merged): made retrieval evaluation skip repeated NDCG work. Same scores, 12% to 49% faster on a synthetic benchmark, depending on how many cutoffs are scored.
+- **[FlagOpen/FlagEmbedding #1670](https://github.com/FlagOpen/FlagEmbedding/pull/1670)** (in review): stops the embedder from encoding the first batch twice when it probes the batch size.
 
 ## Tech stack
 
