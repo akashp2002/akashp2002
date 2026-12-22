@@ -1,46 +1,35 @@
-# Hi, I'm Akash P
+# Akash P · AI Engineer
 
-**AI Engineer building LLM applications that are tested, measured and deployed.**
+I build and evaluate AI agents and retrieval systems in Python. I’m based in Kerala, India, and open to relocation for GenAI engineering roles.
 
-I'm an MCA graduate (2026) from Kerala, India(Open To Relocate). I work mainly with Python, LangGraph, RAG and FastAPI, and I care about proving that an AI system works, not just that it runs.
-
-**Open to AI Engineer, Generative AI and LLM roles.** [Connect on LinkedIn](https://www.linkedin.com/in/akash-p-a80255291/)
-
-🌐 **Personal Portfolio:** [https://akash-p.vercel.app/](https://akash-p.vercel.app/)
-
-## Featured projects
-
-### [CareerPilot AI](https://github.com/akashp2002/careerpilot_ai)
-
-An AI agent that finds jobs matching your resume and backs every claimed strength with a quote from it.
-
-- Ranking quality (NDCG@10) raised from 0.68 to 0.94 on 330 graded resume-job pairs
-- 750+ tests, a ranking-quality check and an agent evaluation run before each AWS deployment
-- **Built with:** LangGraph, MCP, FastAPI, PostgreSQL, Redis, React, AWS
-
-[Live demo](https://ai-careerpilot.duckdns.org) (no sign-up needed) · [Video](https://youtu.be/81gS3jY-cFY?si=qlEKEdS3ZKA7NSh3)
-
-### [Cloudflare Incident RAG](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT)
-
-Answers questions about Cloudflare outages from 99 public postmortems, with sources, and declines when the reports don't have the answer.
-
-- Top-1 retrieval accuracy raised from 92.5% to 96.9% on 322 questions
-- CPU reranking made 4x faster with no loss in accuracy
-- **Built with:** LlamaIndex, Qdrant, BM25, cross-encoder reranking, FastAPI, React, Docker
-
-[Live demo](https://cloudflare-assistant.vercel.app/) · [Video](https://youtu.be/mhkmam5SiZw)
+[Portfolio](https://akash-p.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/akash-p-a80255291/)
 
 ## Open source
 
-- **[huggingface/sentence-transformers #4652](https://github.com/huggingface/sentence-transformers/pull/4652)** (merged): made retrieval evaluation skip repeated NDCG work. Same scores, 12% to 49% faster on a synthetic benchmark, depending on how many cutoffs are scored.
-- **[FlagOpen/FlagEmbedding #1670](https://github.com/FlagOpen/FlagEmbedding/pull/1670)** (in review): stops the embedder from encoding the first batch twice when it probes the batch size.
+**[Hugging Face Sentence Transformers #4652](https://github.com/huggingface/sentence-transformers/pull/4652) · Merged**  
+I removed repeated NDCG calculations from the retrieval evaluator. Retrieval and scoring took **12–49% less time** on a synthetic CPU benchmark, depending on the cutoffs tested. Scores were identical.
 
-## Tech stack
+**[FlagEmbedding #1670](https://github.com/FlagOpen/FlagEmbedding/pull/1670) · Open**  
+I proposed reusing embeddings computed during batch-size selection to avoid encoding the first batch twice.
 
-| Area | Tools |
-| --- | --- |
-| AI | LangGraph, LlamaIndex, LangChain, MCP, RAG, Hugging Face Transformers, Ollama |
-| Backend | Python, FastAPI, Node.js, Express.js |
-| Data | PostgreSQL, Redis, Qdrant, MongoDB, MySQL |
-| Deployment | AWS (EC2, RDS), Docker, GitHub Actions, Nginx |
-| Frontend | React, TypeScript, JavaScript |
+## Selected projects
+
+### [CareerPilot AI](https://github.com/akashp2002/careerpilot_ai)
+
+A LangGraph agent searches job boards through MCP, retries weak searches and verifies each claimed strength against the résumé. I improved ranking from **0.68 to 0.94 NDCG@10** on 330 graded pairs of six synthetic résumés and 55 real postings.
+
+[Try a sample résumé](https://ai-careerpilot.duckdns.org) · [Video](https://youtu.be/81gS3jY-cFY) · [Architecture](https://github.com/akashp2002/careerpilot_ai/blob/main/docs/ARCHITECTURE.md) · [Evaluation](https://github.com/akashp2002/careerpilot_ai/blob/main/docs/DEVELOPMENT.md#testing-and-quality-checks)
+
+### [Cloudflare Incident RAG](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT)
+
+Answers questions from 99 outage reports with citations. The right report ranked first **96.9%** of the time on 322 questions with reranking, or **96.6%** when tuning settings on separate questions. I cut CPU reranking time from **13.8 to 3.5 seconds** per query.
+
+[Demo](https://cloudflare-assistant.vercel.app/) · [Video](https://youtu.be/mhkmam5SiZw) · [Retrieval benchmark](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT#held-out-check-of-the-tuned-settings) · [Latency tests](https://github.com/akashp2002/CLOUDFLARE_ASSISTANT#reranker-latency-on-cpu)
+
+### [CodeSense](https://github.com/akashp2002/CodeSense)
+
+This coding agent traces dependencies and checks the exact diff against the user’s approval before opening a pull request. In a local copy of CareerPilot, renaming `client_ip` to `visitor_ip` took **10 edits across 3 files**.
+
+[Rename example](https://github.com/akashp2002/portfolio/blob/main/src/content/cases/codesense/rename.ts) · [Approval check](https://github.com/akashp2002/CodeSense/blob/0f6830cf6839a11babb51c317c3ee07e59621796/Backend/src/codesense/api.py#L665-L680)
+
+**Core stack** · Python, FastAPI, LangGraph, MCP, Qdrant, PostgreSQL, Redis, React, Docker, GitHub Actions and AWS
